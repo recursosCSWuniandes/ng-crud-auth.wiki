@@ -7,7 +7,7 @@
 
 ## Configuración de AuthService
 Los atributos de configuración de authService y sus valores por defecto son:
-```
+```javascript
 {
     apiUrl: 'users', // URI raíz donde se encuentran los servicios de login, logout y registro
     successPath: '/product', //URI a la cual dirigirse después de autenticación exitosa
