@@ -1,0 +1,2 @@
+# loginButton
+La directiva loginButton permite añadir un botón que dinámicamente cambia dependiendo de si el usuario está autenticado o no. Cuando el usuario está autenticado, muestra la opción de logout, de lo contrario ofrece la opción login.
