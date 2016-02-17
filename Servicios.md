@@ -5,6 +5,59 @@
 - `setRoles`: Define los roles existentes
 - `getRoles`: Obtiene la configuración actual de roles.
 
+## Ejemplo setValues
+```js
+mod.config(['authServiceProvider', function (auth) {
+    auth.setValues({
+            apiUrl: 'api/users/',
+            loginState: 'login',
+            logoutRedirectState: 'login',
+            registerState: 'register',
+            forgotPassState: 'forgot',
+            successState: 'home',
+            forbiddenState: 'forbidden',
+            loginURL: 'login',
+            registerURL: 'register',
+            logoutURL: 'logout',
+            forgotPassURL: 'forgot',
+            meURL: 'me'
+        });
+}]);
+```
+## Ejemplo setRoles
+```js
+mod.config(['authServiceProvider', function (auth) {
+  auth.setRoles({
+    'customer': [{
+            id: 'correctionRequest',
+            label: 'Corrections',
+            icon: 'list-alt',
+            state: 'correctionRequest'
+        }, {
+            id: 'translationRequest',
+            label: 'Translations',
+            icon: 'list-alt',
+            state: 'translationRequest'
+        }, {
+            id: 'profile',
+            label: 'Profile',
+            icon: 'list-alt',
+            state: 'profile'
+        }],
+    'translator': [{
+            id: 'profile',
+            label: 'Profile',
+            icon: 'list-alt',
+            state: 'profile'
+        }, {
+            id: 'skills',
+            label: 'Skills',
+            icon: 'list-alt',
+            state: 'skills'
+        }]});
+}]);
+```
+
 ## Configuración de AuthService
 Los atributos de configuración de authService y sus valores por defecto son:
 ```javascript
