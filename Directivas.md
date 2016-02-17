@@ -8,4 +8,6 @@ La directiva loginButton permite añadir un botón que dinámicamente cambia dep
 ```
 
 # Configuración
-Para configurar los botones que aperecen en el menú de usuario
+Para configurar los botones que aperecen en el menú de usuario mirar [authServiceProvider][provider]
+
+[provider]: http://www.google.com "authServiceProvider"
